@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "browse": "Browse",
+    "claim": "Add Your Community"
+  },
+  "hero": {
+    "headline": "Find your people.\nFind your Bloc.",
+    "subheadline": "Discover the best offline communities in Berlin.",
+    "search_placeholder": "Search communities..."
+  },
+  "home": {
+    "all_communities": "All Communities"
+  },
+  "browse": {
+    "title": "Browse Communities",
+    "search_placeholder": "Search communities...",
+    "filters": "Filters",
+    "category": "Category",
+    "day": "Day of Week",
+    "neighborhood": "Neighborhood",
+    "results_one": "{{count}} community",
+    "results_other": "{{count}} communities",
+    "no_results": "No communities match your filters.",
+    "clear_filters": "Clear filters"
+  },
+  "card": {
+    "next_meeting": "Next meeting",
+    "view": "View community"
+  },
+  "detail": {
+    "neighborhood": "Neighborhood",
+    "schedule": "Schedule",
+    "next_meeting": "Next meeting",
+    "instagram": "Instagram",
+    "instagram_placeholder": "@coming_soon",
+    "get_in_touch": "Get in touch",
+    "back": "Back to Browse"
+  },
+  "claim": {
+    "title": "Add Your Community",
+    "subtitle": "Is your community missing from Bloc? Let us know and we'll add it.",
+    "community_name": "Community Name",
+    "your_name": "Your Name",
+    "email": "Email Address",
+    "submit": "Submit",
+    "success_title": "Thanks — we'll be in touch.",
+    "success_message": "We've received your request and will reach out within a few days."
+  },
+  "footer": {
+    "tagline": "Bloc Berlin",
+    "copy": "© {{year}} Bloc Berlin"
+  },
+  "categories": {
+    "Run Club": "Run Club",
+    "Dinner Club": "Dinner Club",
+    "Book Club": "Book Club",
+    "Sports": "Sports"
+  },
+  "days": {
+    "Monday": "Monday",
+    "Tuesday": "Tuesday",
+    "Wednesday": "Wednesday",
+    "Thursday": "Thursday",
+    "Friday": "Friday",
+    "Saturday": "Saturday",
+    "Sunday": "Sunday"
+  },
+  "neighborhoods": {
+    "Mitte": "Mitte",
+    "Prenzlauer Berg": "Prenzlauer Berg",
+    "Kreuzberg": "Kreuzberg",
+    "Friedrichshain": "Friedrichshain",
+    "Neukölln": "Neukölln",
+    "Charlottenburg": "Charlottenburg"
+  }
+}

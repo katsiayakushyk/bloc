@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "browse": "Entdecken",
+    "claim": "Community hinzufügen"
+  },
+  "hero": {
+    "headline": "Finde deine Leute.\nFinde deinen Bloc.",
+    "subheadline": "Entdecke die besten Offline-Communities in Berlin.",
+    "search_placeholder": "Communities suchen..."
+  },
+  "home": {
+    "all_communities": "Alle Communities"
+  },
+  "browse": {
+    "title": "Communities entdecken",
+    "search_placeholder": "Communities suchen...",
+    "filters": "Filter",
+    "category": "Kategorie",
+    "day": "Wochentag",
+    "neighborhood": "Kiez",
+    "results_one": "{{count}} Community",
+    "results_other": "{{count}} Communities",
+    "no_results": "Keine Communities gefunden.",
+    "clear_filters": "Filter zurücksetzen"
+  },
+  "card": {
+    "next_meeting": "Nächstes Treffen",
+    "view": "Community ansehen"
+  },
+  "detail": {
+    "neighborhood": "Kiez",
+    "schedule": "Termine",
+    "next_meeting": "Nächstes Treffen",
+    "instagram": "Instagram",
+    "instagram_placeholder": "@demnächst",
+    "get_in_touch": "Kontakt aufnehmen",
+    "back": "Zurück zur Übersicht"
+  },
+  "claim": {
+    "title": "Community hinzufügen",
+    "subtitle": "Fehlt deine Community bei Bloc? Schreib uns und wir fügen sie hinzu.",
+    "community_name": "Name der Community",
+    "your_name": "Dein Name",
+    "email": "E-Mail-Adresse",
+    "submit": "Absenden",
+    "success_title": "Danke — wir melden uns bald.",
+    "success_message": "Wir haben deine Anfrage erhalten und werden uns innerhalb weniger Tage melden."
+  },
+  "footer": {
+    "tagline": "Bloc Berlin",
+    "copy": "© {{year}} Bloc Berlin"
+  },
+  "categories": {
+    "Run Club": "Laufgruppe",
+    "Dinner Club": "Dinner Club",
+    "Book Club": "Buchclub",
+    "Sports": "Sport"
+  },
+  "days": {
+    "Monday": "Montag",
+    "Tuesday": "Dienstag",
+    "Wednesday": "Mittwoch",
+    "Thursday": "Donnerstag",
+    "Friday": "Freitag",
+    "Saturday": "Samstag",
+    "Sunday": "Sonntag"
+  },
+  "neighborhoods": {
+    "Mitte": "Mitte",
+    "Prenzlauer Berg": "Prenzlauer Berg",
+    "Kreuzberg": "Kreuzberg",
+    "Friedrichshain": "Friedrichshain",
+    "Neukölln": "Neukölln",
+    "Charlottenburg": "Charlottenburg"
+  }
+}

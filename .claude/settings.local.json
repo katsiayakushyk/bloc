@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH\")",
+      "Bash(npm install:*)",
+      "Bash(echo $PATH)",
+      "Bash(echo $SHELL)",
+      "Bash(command -v node)",
+      "Bash(command -v npm)",
+      "Bash(command -v nvm)",
+      "Bash(command -v bun)",
+      "Bash(source ~/.zshrc)",
+      "Bash(source ~/.zprofile)",
+      "Bash(source ~/.nvm/nvm.sh)",
+      "Bash(npm --version)",
+      "Bash(lsof -ti:3000)",
+      "Bash(gh auth:*)",
+      "Bash(git --version)",
+      "Bash(git config:*)"
+    ]
+  }
+}
